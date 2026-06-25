@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap');
+
+body {
+    font-family: "Black Ops One", sans-serif;
+    background-color:blueviolet;
+    margin: 0;
+    padding: 20px;
+}
+
+.productos-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px; 
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.productos-container > div {
+    display: flex; 
+    background-color: #e0f2fe; 
+    border: 0px solid #000; 
+    border-radius: 4px; 
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease;
+}
+
+.productos-container > div:hover {
+    transform: translateY(-3px);
+}
+
+.productos-container img {
+    width: 175px;
+    height: 175px;
+    object-fit: cover; 
+}
+
+.productos-container div > div {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.productos-container h3 {
+    margin: 0 0 8px 0;
+    font-size: 1.2rem;
+    color: #000;
+    font-weight: bold;
+}
+
+.productos-container p {
+    margin: 3px 0;
+    font-size: 0.85rem;
+    color: #334155; 
+    font-weight: 500;
+}
